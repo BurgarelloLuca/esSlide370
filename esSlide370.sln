@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "esSlide370", "esSlide370\esSlide370.csproj", "{27C4A9B6-5FD1-47E0-8CB6-FAD438EAC55F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{27C4A9B6-5FD1-47E0-8CB6-FAD438EAC55F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{27C4A9B6-5FD1-47E0-8CB6-FAD438EAC55F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{27C4A9B6-5FD1-47E0-8CB6-FAD438EAC55F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{27C4A9B6-5FD1-47E0-8CB6-FAD438EAC55F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F0734A29-1B87-4878-BA4C-0983D309C7A8}
+	EndGlobalSection
+EndGlobal
